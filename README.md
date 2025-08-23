@@ -11,7 +11,7 @@ A multi-tier chatbot system built with LangGraph demonstrating progressive AI ar
 
 This project implements modular coding principles in AI development through three progressive implementation tiers, each building upon the previous with increased sophistication and capability.
 
-**🚀 Live Demo**: [Try the Agentic Chatbot]([https://your-streamlit-app-url.streamlit.app/](https://agentic-chatb-fncrjxbrrx8bwac2etbfbs.streamlit.app/))
+**🚀 Live Demo**: https://agentic-chatb-fncrjxbrrx8bwac2etbfbs.streamlit.app/
 
 ## Architecture
 
