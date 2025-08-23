@@ -31,7 +31,7 @@ SCHEDULER → FETCH NEWS → SUMMARIZER → SAVE RESULTS → DISPLAY
 ### Tier 1: Basic Chatbot
 Simple conversational interface using LangGraph nodes for basic query-response functionality.
 
-![Tier 1 Interface](chatbot.jpg)
+![Tier 1 Interface](basic.jpg)
 *Basic chatbot interface with simple conversation flow*
 
 ```python
